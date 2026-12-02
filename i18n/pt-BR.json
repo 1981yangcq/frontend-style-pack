@@ -393,7 +393,7 @@
  "groups.G5": "Brutal e antidesign",
  "groups.G6": "Natureza · humano · acessível",
  "groups.G7": "Movimento e interação",
- "prompt.template": "Crie uma página no estilo visual «{name}».\n\nComo é: {desc}\nPrecisa cumprir: {feat}\n\nCor: fundo {bg} | card {surface} | texto {ink} | acento {accent}\nForma: raio {radius} | borda {border} | sombra {shadow}\n\nEvite: {anti}\n\nO que preciso: <descreva a página que você quer>",
+ "prompt.template": "Este é um pacote de estilo de design frontend «{name}». Trate-o como a única fonte de verdade visual.\n\nArquivos do pacote:\n· demo.html — a página completa neste estilo (landing page + 105 componentes), a referência do resultado final\n· spec.md — ficha técnica: design tokens, recursos obrigatórios, proibições, piso de acessibilidade\n· theme.css — a folha de estilos gerada dos tokens, pronta para importar\n· spec.json — a mesma ficha, legível por máquina\n\nTrabalhe nesta ordem:\n1. Leia primeiro spec.md e theme.css. Construa a página sobre esses tokens (variáveis CSS); não invente uma segunda paleta.\n2. Para componentes novos, siga a borda, o raio, a sombra e o espaçamento do componente equivalente em demo.html. Reutilize as mesmas regras; não improvise estilos.\n3. O que o pacote não define mas a página precisa (nome da marca, estrutura de navegação, textos, imagens): pergunte primeiro. Se eu não estiver, use marcadores neutros e marque como TODO.\n4. Não misture recursos de outros estilos nem deixe os padrões de uma biblioteca de UI externa sobrescreverem esses tokens.\n\nSe você não estiver vendo esses arquivos, me avise e eu colo theme.css e spec.md.",
  "groups.all": "Tudo",
  "site.source": " Fonte: ",
  "site.srcVideo": "Vídeo",
@@ -460,7 +460,6 @@
   "解压，打开 demo.html": "Descompacte e abra demo.html",
   "你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。": "Você verá a página completa deste estilo: landing page mais 105 componentes. Basta dar dois cliques.",
   "想做自己的页面": "Crie sua própria página",
-  "点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。": "Clique em «Copiar instrução para a IA», cole em qualquer IA e troque a última linha pelo que você precisa.",
   "进阶：想自己改代码？": "Avançado: quer mexer no código?",
   "复制 CSS 变量": "Copiar variáveis CSS",
   "zip 里还有 spec.md（规格卡）和 theme.css（现成样式表）": "O zip também traz spec.md (ficha técnica) e theme.css (folha de estilos pronta)",
@@ -1041,6 +1040,7 @@
   "复古胶片": "Filme vintage",
   "← 速查表": "← Índice",
   "◱ 组件（105）": "◱ Componentes (105)",
-  "home.feel.light": "Tone"
+  "home.feel.light": "Tone",
+  "点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。": "Clique em «Copiar instrução para a IA» e entregue também theme.css e spec.md do pacote: assim ela sabe como usar esses tokens."
  }
 }

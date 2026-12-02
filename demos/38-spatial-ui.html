@@ -503,19 +503,21 @@ body{--imgf:brightness(.78) saturate(1.1);--duo:0}
     <button class="tbBtn" id="howBtn">怎么用？</button>
   </div>
   <template id="tokTpl">:root{ --bg:#05070f; --surface:rgba(255,255,255,.06); --ink:#eaf0ff; --muted:#93a2c4; --line:rgba(255,255,255,.12); --accent:#7c9cff; --on-accent:#05070f; --radius:22px }</template>
-  <template id="promptTpl">请用「空间计算」（Spatial UI / VisionOS）这套视觉风格，帮我做一个页面。
+  <template id="promptTpl" data-sid="38">这是一套「空间计算」前端设计风格包，请把它当作唯一的视觉依据。
 
-它长什么样：为头显和空间屏设计：界面像悬在空气里的玻璃板，有厚度、有光照。
-要抓住这几点：blur(20px) 强模糊 / 22px 超大圆角 / 1px 微光玻璃轮廓 / 深空渐变 / 轻量景深
+包内文件：
+· demo.html —— 该风格的完整页面（落地页 + 105 个组件），是最终效果的参照
+· spec.md —— 规格卡：设计 tokens、必用手法、禁止项、无障碍下限
+· theme.css —— 由 tokens 生成的样式表，可直接引入
+· spec.json —— 同一份规格的机器可读版本
 
-配色（直接用这些值）：
-  背景 #05070f｜卡片 rgba(255,255,255,.06)｜文字 #eaf0ff｜强调色 #7c9cff
-形状：
-  圆角 22px｜卡片边 1px solid rgba(255,255,255,.12)｜卡片阴影 0 30px 80px rgba(0,0,0,.6)
+请按这个顺序工作：
+1. 先读 spec.md 和 theme.css，把页面建在这套 tokens（CSS 变量）之上，不要另起一套配色。
+2. 需要新组件时，参照 demo.html 里同类组件的边框、圆角、阴影、间距，沿用同一套规则，不要自创样式。
+3. 包里没写、但页面必须有的信息（品牌名、导航结构、文案、配图），先问我；我不在时用中性占位并标 TODO。
+4. 不要混入其他风格的手法，也不要让外部 UI 库的默认样式覆盖这套 tokens。
 
-不要出现：不透明面板、硬边、纯色底、重描边
-
-我的需求：<在这里写你要做的页面，比如「一个卖咖啡的落地页，要有首屏、三个卖点、价格表」></template>
+如果你看不到这些文件，先告诉我，我把 theme.css 和 spec.md 贴给你。</template>
 
   <div class="howModal" id="howModal" hidden>
     <div class="howCard">
@@ -524,7 +526,7 @@ body{--imgf:brightness(.78) saturate(1.1);--duo:0}
       <ol class="howList">
         <li><b>下载风格包</b><span>点左上角「⤓ 下载风格包」，得到一个 zip。里面就是这个风格的全部代码 + 说明。</span></li>
         <li><b>解压，打开 demo.html</b><span>你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。</span></li>
-        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。</span></li>
+        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。</span></li>
       </ol>
       <div class="howAdv">
         <span>进阶：想自己改代码？</span>

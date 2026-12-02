@@ -128,6 +128,13 @@
       }
     });
 
+    var ptpl = document.getElementById('promptTpl');
+    if (ptpl && dict['prompt.template']) {
+      var sid = ptpl.getAttribute('data-sid') || '';
+      var nm = (dict.styles && dict.styles[sid] && dict.styles[sid].name) || '';
+      ptpl.innerHTML = dict['prompt.template'].replace('{name}', nm);
+    }
+
     var pt = dict['prompt.template'] || '';
     translateRoot(document.body, dict.text);
     swapThumbs(document);

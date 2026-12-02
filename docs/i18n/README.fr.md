@@ -40,7 +40,7 @@ Ici le style arrive en pack complet : un jeu de couleurs, un système de rayons 
 | Qui vous êtes | Quoi faire |
 |---|---|
 | **Il me faut une page, vite** | Choisissez dans l'aperçu → téléchargez le zip → décompressez et ouvrez `demo.html` |
-| **Je veux que l'IA la fasse** | Cliquez sur « Copier la consigne pour l'IA », collez-la et changez la dernière ligne |
+| **Je veux que l'IA la fasse** | Cliquez sur « Copier la consigne pour l'IA » et donnez aussi theme.css et spec.md |
 | **Je vais toucher au code** | Le zip contient `spec.md` (fiche technique) et `theme.css` (tokens et composants prêts) |
 
 > Pas besoin de savoir ce qu'est le « néobrutalisme ». Regardez, c'est tout.
@@ -51,7 +51,7 @@ Ici le style arrive en pack complet : un jeu de couleurs, un système de rayons 
 
 1. **Choisir à l'œil** — filtrez par ton / dureté / densité, ou cliquez sur 🎲 Au hasard
 2. **Télécharger le pack** — un zip arrive ; décompressez et ouvrez `怎么用.html` ou `demo.html`
-3. **Créer votre page** — copiez la consigne pour l'IA, collez-la, changez la dernière ligne
+3. **Créer votre page** — Transmettez la consigne avec theme.css
 
 ---
 

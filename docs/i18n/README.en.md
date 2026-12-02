@@ -40,7 +40,7 @@ Here the style comes as a whole pack: one colour set, one radius and shadow syst
 | Who you are | What to do |
 |---|---|
 | **I just need a page, fast** | Pick one in the preview → download the zip → unzip and open `demo.html` |
-| **I want AI to build it** | Hit “Copy prompt for AI”, paste into any AI, replace the last line with your request |
+| **I want AI to build it** | Hit “Copy prompt for AI” and give the AI theme.css and spec.md too |
 | **I'll edit the code** | The zip has `spec.md` (spec card) + `theme.css` (ready tokens and components) |
 
 > You don't need to know what “neo-brutalism” means. Just look.
@@ -51,7 +51,7 @@ Here the style comes as a whole pack: one colour set, one radius and shadow syst
 
 1. **Pick one by look** — filter by tone / edge / density on the home page, or hit 🎲 Feeling lucky
 2. **Download the pack** — you get a zip; unzip and open `怎么用.html` (how to use) or `demo.html`
-3. **Build your own page** — copy the AI prompt, paste it, change the last line
+3. **Build your own page** — Hand the AI the prompt together with theme.css
 
 ---
 

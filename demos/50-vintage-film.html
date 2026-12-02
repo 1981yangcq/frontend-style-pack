@@ -511,19 +511,21 @@ body{--imgf:sepia(.35) saturate(.85) contrast(1.05);--duo:0}
     <button class="tbBtn" id="howBtn">怎么用？</button>
   </div>
   <template id="tokTpl">:root{ --bg:#f5e8d0; --surface:#faf0dd; --ink:#3a2a10; --muted:#8a7550; --line:#e3d2b0; --accent:#8b6914; --on-accent:#f7efd9; --radius:4px }</template>
-  <template id="promptTpl">请用「复古胶片」（Vintage Analog / Retro Film）这套视觉风格，帮我做一个页面。
+  <template id="promptTpl" data-sid="50">这是一套「复古胶片」前端设计风格包，请把它当作唯一的视觉依据。
 
-它长什么样：旧照片和旧书的气质：暖黄氧化色、胶片颗粒、棕色调。
-要抓住这几点：#f5e8d0 暖黄纸色 / Georgia 衬线 / 胶片颗粒噪点 / #3a2a10 深棕页眉 / 古铜按钮
+包内文件：
+· demo.html —— 该风格的完整页面（落地页 + 105 个组件），是最终效果的参照
+· spec.md —— 规格卡：设计 tokens、必用手法、禁止项、无障碍下限
+· theme.css —— 由 tokens 生成的样式表，可直接引入
+· spec.json —— 同一份规格的机器可读版本
 
-配色（直接用这些值）：
-  背景 #f5e8d0｜卡片 #faf0dd｜文字 #3a2a10｜强调色 #8b6914
-形状：
-  圆角 4px｜卡片边 1px solid #e8d8b4｜卡片阴影 0 1px 3px rgba(80,60,20,.10)
+请按这个顺序工作：
+1. 先读 spec.md 和 theme.css，把页面建在这套 tokens（CSS 变量）之上，不要另起一套配色。
+2. 需要新组件时，参照 demo.html 里同类组件的边框、圆角、阴影、间距，沿用同一套规则，不要自创样式。
+3. 包里没写、但页面必须有的信息（品牌名、导航结构、文案、配图），先问我；我不在时用中性占位并标 TODO。
+4. 不要混入其他风格的手法，也不要让外部 UI 库的默认样式覆盖这套 tokens。
 
-不要出现：纯白、高饱和、锐利边缘、无颗粒
-
-我的需求：<在这里写你要做的页面，比如「一个卖咖啡的落地页，要有首屏、三个卖点、价格表」></template>
+如果你看不到这些文件，先告诉我，我把 theme.css 和 spec.md 贴给你。</template>
 
   <div class="howModal" id="howModal" hidden>
     <div class="howCard">
@@ -532,7 +534,7 @@ body{--imgf:sepia(.35) saturate(.85) contrast(1.05);--duo:0}
       <ol class="howList">
         <li><b>下载风格包</b><span>点左上角「⤓ 下载风格包」，得到一个 zip。里面就是这个风格的全部代码 + 说明。</span></li>
         <li><b>解压，打开 demo.html</b><span>你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。</span></li>
-        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。</span></li>
+        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。</span></li>
       </ol>
       <div class="howAdv">
         <span>进阶：想自己改代码？</span>

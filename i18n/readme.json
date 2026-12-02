@@ -21,7 +21,7 @@
    ],
    [
     "想让 AI 帮你做",
-    "点「复制给 AI 的话」，粘给任意 AI，最后一行换成你的需求"
+    "点「复制给 AI 的话」，和包里的 theme.css、spec.md 一起给 AI"
    ],
    [
     "要自己改代码",
@@ -33,7 +33,7 @@
   "steps": [
    "**看图挑一个** —— 首页支持按「明暗 / 软硬 / 繁简」筛，或者点 🎲 手气不错",
    "**点「下载风格包」** —— 得到一个 zip，解压后双击 `怎么用.html` 或 `demo.html`",
-   "**想做自己的页面** —— 复制「给 AI 的话」，粘给 AI，改最后一行"
+   "**想做自己的页面** — 把「给 AI 的话」连同 theme.css 一起交给 AI"
   ],
   "styles_h": "50 种风格",
   "styles_hint": "点「预览」看完整页面，点「下载」直接拿 zip。",
@@ -117,7 +117,7 @@
    ],
    [
     "I want AI to build it",
-    "Hit “Copy prompt for AI”, paste into any AI, replace the last line with your request"
+    "Hit “Copy prompt for AI” and give the AI theme.css and spec.md too"
    ],
    [
     "I'll edit the code",
@@ -129,7 +129,7 @@
   "steps": [
    "**Pick one by look** — filter by tone / edge / density on the home page, or hit 🎲 Feeling lucky",
    "**Download the pack** — you get a zip; unzip and open `怎么用.html` (how to use) or `demo.html`",
-   "**Build your own page** — copy the AI prompt, paste it, change the last line"
+   "**Build your own page** — Hand the AI the prompt together with theme.css"
   ],
   "styles_h": "50 styles",
   "styles_hint": "“Preview” opens the full page, “Download” gives you the zip.",
@@ -215,7 +215,7 @@
    ],
    [
     "AI に作らせたい",
-    "「AI への指示をコピー」を押し、任意の AI に貼り付けて最後の行を自分の要望に変える"
+    "「AI への指示をコピー」を押し、theme.css と spec.md も一緒に渡す"
    ],
    [
     "コードを自分で直す",
@@ -227,7 +227,7 @@
   "steps": [
    "**見た目で選ぶ** —— トップで明暗／硬さ／密度で絞り込むか、🎲 おまかせを押す",
    "**パックを落とす** —— zip が届きます。解凍して `怎么用.html`（使い方）か `demo.html` を開く",
-   "**自分のページを作る** —— AI への指示をコピーして貼り、最後の行だけ変える"
+   "**自分のページを作る** — AI への指示と theme.css をセットで渡す"
   ],
   "styles_h": "50 種のスタイル",
   "styles_hint": "「プレビュー」で完全なページ、「ダウンロード」で zip が手に入ります。",
@@ -312,7 +312,7 @@
    ],
    [
     "AI에게 만들게 하고 싶다",
-    "‘AI에게 줄 지시 복사’를 누르고 아무 AI에 붙여넣은 뒤 마지막 줄만 바꾸기"
+    "‘AI에게 줄 지시 복사’를 누르고 theme.css, spec.md도 함께 주기"
    ],
    [
     "코드를 직접 고치겠다",
@@ -324,7 +324,7 @@
   "steps": [
    "**보고 고르기** —— 첫 화면에서 명암 / 강도 / 밀도로 걸러내거나 🎲 랜덤을 누릅니다",
    "**팩 받기** —— zip이 받아집니다. 압축을 풀고 `怎么用.html`(사용법)이나 `demo.html`을 엽니다",
-   "**내 페이지 만들기** —— AI 지시를 복사해 붙이고 마지막 줄만 바꿉니다"
+   "**내 페이지 만들기** — AI 지시와 theme.css를 함께 건네기"
   ],
   "styles_h": "50가지 스타일",
   "styles_hint": "‘미리보기’는 완성된 페이지, ‘다운로드’는 zip입니다.",
@@ -409,7 +409,7 @@
    ],
    [
     "Quiero que la IA lo haga",
-    "Pulsa «Copiar instrucción para la IA», pégala en cualquier IA y cambia la última línea"
+    "Pulsa «Copiar instrucción para la IA» y dale también theme.css y spec.md"
    ],
    [
     "Voy a tocar el código",
@@ -421,7 +421,7 @@
   "steps": [
    "**Elige a ojo** — filtra por tono / dureza / densidad en la portada, o pulsa 🎲 Al azar",
    "**Descarga el pack** — obtienes un zip; descomprime y abre `怎么用.html` (cómo se usa) o `demo.html`",
-   "**Crea tu página** — copia la instrucción para la IA, pégala y cambia la última línea"
+   "**Crea tu página** — Entrega la instrucción junto con theme.css"
   ],
   "styles_h": "50 estilos",
   "styles_hint": "«Vista previa» abre la página completa; «Descargar» te da el zip.",
@@ -506,7 +506,7 @@
    ],
    [
     "Je veux que l'IA la fasse",
-    "Cliquez sur « Copier la consigne pour l'IA », collez-la et changez la dernière ligne"
+    "Cliquez sur « Copier la consigne pour l'IA » et donnez aussi theme.css et spec.md"
    ],
    [
     "Je vais toucher au code",
@@ -518,7 +518,7 @@
   "steps": [
    "**Choisir à l'œil** — filtrez par ton / dureté / densité, ou cliquez sur 🎲 Au hasard",
    "**Télécharger le pack** — un zip arrive ; décompressez et ouvrez `怎么用.html` ou `demo.html`",
-   "**Créer votre page** — copiez la consigne pour l'IA, collez-la, changez la dernière ligne"
+   "**Créer votre page** — Transmettez la consigne avec theme.css"
   ],
   "styles_h": "50 styles",
   "styles_hint": "« Aperçu » ouvre la page complète, « Télécharger » donne le zip.",
@@ -603,7 +603,7 @@
    ],
    [
     "Quero que a IA faça",
-    "Clique em «Copiar instrução para a IA», cole em qualquer IA e troque a última linha"
+    "Clique em «Copiar instrução para a IA» e entregue também theme.css e spec.md"
    ],
    [
     "Vou mexer no código",
@@ -615,7 +615,7 @@
   "steps": [
    "**Escolha olhando** — filtre por tom / dureza / densidade, ou clique em 🎲 Aleatório",
    "**Baixe o pacote** — chega um zip; descompacte e abra `怎么用.html` ou `demo.html`",
-   "**Crie sua página** — copie a instrução para a IA, cole e troque a última linha"
+   "**Crie sua página** — Entregue a instrução junto com theme.css"
   ],
   "styles_h": "50 estilos",
   "styles_hint": "«Prévia» abre a página completa; «Baixar» entrega o zip.",
@@ -700,7 +700,7 @@
    ],
    [
     "Ich lasse die KI bauen",
-    "„Anweisung für die KI kopieren“ drücken, in eine KI einfügen, letzte Zeile ersetzen"
+    "„Anweisung für die KI kopieren“ drücken und theme.css und spec.md mitgeben"
    ],
    [
     "Ich schraube am Code",
@@ -712,7 +712,7 @@
   "steps": [
    "**Nach Ansicht wählen** — nach Helligkeit / Härte / Dichte filtern oder 🎲 Zufall drücken",
    "**Paket laden** — ein Zip kommt an; entpacken und `怎么用.html` oder `demo.html` öffnen",
-   "**Eigene Seite bauen** — KI-Anweisung kopieren, einfügen, letzte Zeile ändern"
+   "**Eigene Seite bauen** — Anweisung zusammen mit theme.css übergeben"
   ],
   "styles_h": "50 Stile",
   "styles_hint": "„Vorschau“ öffnet die ganze Seite, „Laden“ gibt dir das Zip.",
@@ -797,7 +797,7 @@
    ],
    [
     "Хочу, чтобы сделал ИИ",
-    "Нажмите «Скопировать инструкцию для ИИ», вставьте в любой ИИ и замените последнюю строку"
+    "Нажмите «Скопировать инструкцию для ИИ» и передайте theme.css и spec.md"
    ],
    [
     "Буду править код сам",
@@ -809,7 +809,7 @@
   "steps": [
    "**Выберите глазами** — фильтр по тону / жёсткости / плотности или кнопка 🎲 Случайно",
    "**Скачайте пакет** — придёт zip; распакуйте и откройте `怎么用.html` или `demo.html`",
-   "**Сделайте свою страницу** — скопируйте инструкцию для ИИ, вставьте и поменяйте последнюю строку"
+   "**Сделайте свою страницу** — Передайте инструкцию вместе с theme.css"
   ],
   "styles_h": "50 стилей",
   "styles_hint": "«Просмотр» открывает целую страницу, «Скачать» отдаёт zip.",
@@ -894,7 +894,7 @@
    ],
    [
     "想讓 AI 幫你做",
-    "點「複製給 AI 的話」，貼給任意 AI，最後一行換成你的需求"
+    "點「複製給 AI 的話」，和包裡的 theme.css、spec.md 一起給 AI"
    ],
    [
     "要自己改程式碼",
@@ -906,7 +906,7 @@
   "steps": [
    "**看圖挑一個** —— 首頁支援按「明暗 / 軟硬 / 繁簡」篩選，或點 🎲 手氣不錯",
    "**點「下載風格包」** —— 得到一個 zip，解壓縮後點兩下 `怎么用.html` 或 `demo.html`",
-   "**想做自己的頁面** —— 複製「給 AI 的話」，貼給 AI，改最後一行"
+   "**想做自己的頁面** — 把「給 AI 的話」連同 theme.css 一起交給 AI"
   ],
   "styles_h": "50 種風格",
   "styles_hint": "點「預覽」看完整頁面，點「下載」直接拿 zip。",

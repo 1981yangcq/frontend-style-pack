@@ -8,6 +8,7 @@ import json, os, html as H
 from string import Template
 from themes import THEMES, SLUGS
 import build_components as BC
+PROMPT_ZH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n", "prompt.json"), encoding="utf-8"))["zh-CN"]
 from build_bundle import ANTI as ANTI_TXT
 
 OUT = os.path.dirname(os.path.abspath(__file__))
@@ -804,7 +805,7 @@ $raw2
     <button class="tbBtn" id="howBtn">怎么用？</button>
   </div>
   <template id="tokTpl">$tokencss</template>
-  <template id="promptTpl">$prompt</template>
+  <template id="promptTpl" data-sid="$sid4">$prompt</template>
 
   <div class="howModal" id="howModal" hidden>
     <div class="howCard">
@@ -813,7 +814,7 @@ $raw2
       <ol class="howList">
         <li><b>下载风格包</b><span>点左上角「⤓ 下载风格包」，得到一个 zip。里面就是这个风格的全部代码 + 说明。</span></li>
         <li><b>解压，打开 demo.html</b><span>你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。</span></li>
-        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。</span></li>
+        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。</span></li>
       </ol>
       <div class="howAdv">
         <span>进阶：想自己改代码？</span>
@@ -1238,19 +1239,8 @@ for i, sid in enumerate(order):
         raildata=RAILDATA, slug=slug,
         tokencss=":root{ --bg:%s; --surface:%s; --ink:%s; --muted:%s; --line:%s; --accent:%s; --on-accent:%s; --radius:%s }" % (
             th["bg"], th["surface"], th["ink"], th["muted"], th["line"], th["accent"], th["on_accent"], th["radius"]),
-        prompt=(
-            "请用「%s」（%s）这套视觉风格，帮我做一个页面。\n\n"
-            "它长什么样：%s\n"
-            "要抓住这几点：%s\n\n"
-            "配色（直接用这些值）：\n"
-            "  背景 %s｜卡片 %s｜文字 %s｜强调色 %s\n"
-            "形状：\n"
-            "  圆角 %s｜卡片边 %s｜卡片阴影 %s\n\n"
-            "不要出现：%s\n\n"
-            "我的需求：<在这里写你要做的页面，比如「一个卖咖啡的落地页，要有首屏、三个卖点、价格表」>"
-        ) % (s["cn"], s["en"], s["desc"], s["feat"], th["bg"], th["surface"],
-             th["ink"], th["accent"], th["radius"], th["cardborder"], th["shadow"],
-             ANTI_TXT.get(sid, "")),
+        sid4="%02d" % sid,
+        prompt=PROMPT_ZH.format(name=s["cn"]),
         **{k: th[k] for k in (
             "bg", "bgimg", "surface", "ink", "muted", "line", "accent", "on_accent",
             "radius", "cardpad", "cardborder", "shadow", "btnradius", "btnshadow",

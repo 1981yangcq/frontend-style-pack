@@ -80,20 +80,7 @@ ROOT_README = """# {cn} · {en}
 - 改了 `assets/` 里没有的字体或图片时，记得把依赖一起带走。
 """
 
-PROMPT_TMPL = """请用「{cn}」（{en}）这套视觉风格，帮我做一个页面。
-
-它长什么样：{desc}
-要抓住这几点：{feat}
-
-配色（直接用这些值）：
-  背景 {bg}｜卡片 {surface}｜文字 {ink}｜强调色 {accent}
-形状：
-  圆角 {radius}｜卡片边 {cardborder}｜卡片阴影 {shadow}
-
-不要出现：{anti}
-
-我的需求：<在这里写你要做的页面，比如「一个卖咖啡的落地页，要有首屏、三个卖点、价格表」>
-"""
+PROMPT_TMPL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n", "prompt.json"), encoding="utf-8"))["zh-CN"]
 
 SPEC_TPL = """# {no} {cn} · {en}
 
@@ -252,12 +239,7 @@ def build_one(d):
         duotone=(f"主色双色调叠加：`mix-blend-mode:color` + `opacity:{duo}`" if duo else "无额外染色。"),
     )
 
-    prompt = PROMPT_TMPL.format(
-        cn=d["cn"], en=d["en"], desc=d["desc"], feat=d["feat"],
-        bg=th["bg"], surface=th["surface"], ink=th["ink"], accent=th["accent"],
-        radius=th["radius"], cardborder=th["cardborder"], shadow=th["shadow"],
-        anti=ANTI.get(sid, ""),
-    )
+    prompt = PROMPT_TMPL.format(name=d["cn"])
 
     css = css_vars(th) + THEME_CSS_TAIL.replace("__HW__", th["h1w"]).replace(
         "__TT__", th["ttk"] if th["ttk"] != "none" else "none")

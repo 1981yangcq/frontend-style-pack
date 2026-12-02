@@ -505,19 +505,21 @@ body{--imgf:brightness(.75) saturate(1.2);--duo:0.28}
     <button class="tbBtn" id="howBtn">怎么用？</button>
   </div>
   <template id="tokTpl">:root{ --bg:#1a1a2e; --surface:rgba(255,255,255,.05); --ink:#e6e6ff; --muted:#9a9ac0; --line:rgba(255,255,255,.14); --accent:#7b61ff; --on-accent:#ffffff; --radius:14px }</template>
-  <template id="promptTpl">请用「光标交互」（Interactive Cursor Design）这套视觉风格，帮我做一个页面。
+  <template id="promptTpl" data-sid="45">这是一套「光标交互」前端设计风格包，请把它当作唯一的视觉依据。
 
-它长什么样：把鼠标指针变成主角：准星、拖尾、磁吸，光标本身就是导航。
-要抓住这几点：自定义或十字准星光标 / 拖尾与磁吸 / 发光微辉卡片 / 深紫科技底 / 隐藏默认指针
+包内文件：
+· demo.html —— 该风格的完整页面（落地页 + 105 个组件），是最终效果的参照
+· spec.md —— 规格卡：设计 tokens、必用手法、禁止项、无障碍下限
+· theme.css —— 由 tokens 生成的样式表，可直接引入
+· spec.json —— 同一份规格的机器可读版本
 
-配色（直接用这些值）：
-  背景 #1a1a2e｜卡片 rgba(255,255,255,.05)｜文字 #e6e6ff｜强调色 #7b61ff
-形状：
-  圆角 14px｜卡片边 1px solid rgba(255,255,255,.12)｜卡片阴影 0 0 24px rgba(123,97,255,.22)
+请按这个顺序工作：
+1. 先读 spec.md 和 theme.css，把页面建在这套 tokens（CSS 变量）之上，不要另起一套配色。
+2. 需要新组件时，参照 demo.html 里同类组件的边框、圆角、阴影、间距，沿用同一套规则，不要自创样式。
+3. 包里没写、但页面必须有的信息（品牌名、导航结构、文案、配图），先问我；我不在时用中性占位并标 TODO。
+4. 不要混入其他风格的手法，也不要让外部 UI 库的默认样式覆盖这套 tokens。
 
-不要出现：默认光标、静态页面、无 hover 反馈
-
-我的需求：<在这里写你要做的页面，比如「一个卖咖啡的落地页，要有首屏、三个卖点、价格表」></template>
+如果你看不到这些文件，先告诉我，我把 theme.css 和 spec.md 贴给你。</template>
 
   <div class="howModal" id="howModal" hidden>
     <div class="howCard">
@@ -526,7 +528,7 @@ body{--imgf:brightness(.75) saturate(1.2);--duo:0.28}
       <ol class="howList">
         <li><b>下载风格包</b><span>点左上角「⤓ 下载风格包」，得到一个 zip。里面就是这个风格的全部代码 + 说明。</span></li>
         <li><b>解压，打开 demo.html</b><span>你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。</span></li>
-        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。</span></li>
+        <li><b>想做自己的页面</b><span>点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。</span></li>
       </ol>
       <div class="howAdv">
         <span>进阶：想自己改代码？</span>

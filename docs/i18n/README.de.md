@@ -40,7 +40,7 @@ Hier kommt der Stil als komplettes Paket: ein Farbsatz, ein Radius- und Schatten
 | Wer du bist | Was du tust |
 |---|---|
 | **Ich brauche schnell eine Seite** | In der Vorschau wählen → Zip laden → entpacken und `demo.html` öffnen |
-| **Ich lasse die KI bauen** | „Anweisung für die KI kopieren“ drücken, in eine KI einfügen, letzte Zeile ersetzen |
+| **Ich lasse die KI bauen** | „Anweisung für die KI kopieren“ drücken und theme.css und spec.md mitgeben |
 | **Ich schraube am Code** | Im Zip liegen `spec.md` (Spezifikationskarte) und `theme.css` (fertige Tokens und Komponenten) |
 
 > Du musst nicht wissen, was „Neobrutalismus“ ist. Einfach ansehen.
@@ -51,7 +51,7 @@ Hier kommt der Stil als komplettes Paket: ein Farbsatz, ein Radius- und Schatten
 
 1. **Nach Ansicht wählen** — nach Helligkeit / Härte / Dichte filtern oder 🎲 Zufall drücken
 2. **Paket laden** — ein Zip kommt an; entpacken und `怎么用.html` oder `demo.html` öffnen
-3. **Eigene Seite bauen** — KI-Anweisung kopieren, einfügen, letzte Zeile ändern
+3. **Eigene Seite bauen** — Anweisung zusammen mit theme.css übergeben
 
 ---
 

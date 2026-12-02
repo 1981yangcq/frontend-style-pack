@@ -40,7 +40,7 @@ Aqui o estilo vem inteiro: uma paleta, um sistema de raios e sombras, um conjunt
 | Quem é você | O que fazer |
 |---|---|
 | **Só quero uma página, rápido** | Escolha na prévia → baixe o zip → descompacte e abra `demo.html` |
-| **Quero que a IA faça** | Clique em «Copiar instrução para a IA», cole em qualquer IA e troque a última linha |
+| **Quero que a IA faça** | Clique em «Copiar instrução para a IA» e entregue também theme.css e spec.md |
 | **Vou mexer no código** | O zip traz `spec.md` (ficha técnica) + `theme.css` (tokens e componentes prontos) |
 
 > Não precisa saber o que é «neobrutalismo». Olhe e escolha.
@@ -51,7 +51,7 @@ Aqui o estilo vem inteiro: uma paleta, um sistema de raios e sombras, um conjunt
 
 1. **Escolha olhando** — filtre por tom / dureza / densidade, ou clique em 🎲 Aleatório
 2. **Baixe o pacote** — chega um zip; descompacte e abra `怎么用.html` ou `demo.html`
-3. **Crie sua página** — copie a instrução para a IA, cole e troque a última linha
+3. **Crie sua página** — Entregue a instrução junto com theme.css
 
 ---
 

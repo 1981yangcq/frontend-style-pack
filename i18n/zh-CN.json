@@ -393,7 +393,7 @@
  "groups.G5": "粗野与反设计",
  "groups.G6": "自然·人文·无障碍",
  "groups.G7": "动态与交互",
- "prompt.template": "请用「{name}」这套视觉风格，帮我做一个页面。\n\n它长什么样：{desc}\n要抓住这几点：{feat}\n\n配色：背景 {bg}｜卡片 {surface}｜文字 {ink}｜强调色 {accent}\n形状：圆角 {radius}｜边 {border}｜阴影 {shadow}\n\n不要出现：{anti}\n\n我的需求：<换成你要做的页面>",
+ "prompt.template": "这是一套「{name}」前端设计风格包，请把它当作唯一的视觉依据。\n\n包内文件：\n· demo.html —— 该风格的完整页面（落地页 + 105 个组件），是最终效果的参照\n· spec.md —— 规格卡：设计 tokens、必用手法、禁止项、无障碍下限\n· theme.css —— 由 tokens 生成的样式表，可直接引入\n· spec.json —— 同一份规格的机器可读版本\n\n请按这个顺序工作：\n1. 先读 spec.md 和 theme.css，把页面建在这套 tokens（CSS 变量）之上，不要另起一套配色。\n2. 需要新组件时，参照 demo.html 里同类组件的边框、圆角、阴影、间距，沿用同一套规则，不要自创样式。\n3. 包里没写、但页面必须有的信息（品牌名、导航结构、文案、配图），先问我；我不在时用中性占位并标 TODO。\n4. 不要混入其他风格的手法，也不要让外部 UI 库的默认样式覆盖这套 tokens。\n\n如果你看不到这些文件，先告诉我，我把 theme.css 和 spec.md 贴给你。",
  "groups.all": "全部",
  "site.source": "来源：",
  "site.srcVideo": "视频",

@@ -393,7 +393,7 @@
  "groups.G5": "粗野與反設計",
  "groups.G6": "自然·人文·無障礙",
  "groups.G7": "動態與互動",
- "prompt.template": "請用「{name}」這套視覺風格，帮我做一個頁面。\n\n它長什麼樣：{desc}\n要抓住這幾點：{feat}\n\n配色：背景 {bg}｜卡片 {surface}｜文字 {ink}｜強調色 {accent}\n形狀：圓角 {radius}｜邊 {border}｜陰影 {shadow}\n\n不要出現：{anti}\n\n我的需求：<換成你要做的頁面>",
+ "prompt.template": "這是一套「{name}」前端設計風格包，請把它當成唯一的視覺依據。\n\n包內檔案：\n· demo.html —— 該風格的完整頁面（著陸頁 + 105 個元件），是最終效果的參照\n· spec.md —— 規格卡：設計 tokens、必用手法、禁止項、無障礙下限\n· theme.css —— 由 tokens 產生的樣式表，可直接引入\n· spec.json —— 同一份規格的機器讀版本\n\n請按這個順序工作：\n1. 先讀 spec.md 和 theme.css，把頁面建在這套 tokens（CSS 變數）之上，不要另起一套配色。\n2. 需要新元件時，參照 demo.html 裡同類元件的邊框、圓角、陰影、間距，沿用同一套規則，不要自創樣式。\n3. 包裡沒寫、但頁面必須有的資訊（品牌名、導覽結構、文案、配圖），先問我；我不在時用中性佔位並標 TODO。\n4. 不要混入其他風格的手法，也不要讓外部 UI 套件的預設樣式覆蓋這套 tokens。\n\n如果你看不到這些檔案，先告訴我，我把 theme.css 和 spec.md 貼給你。",
  "groups.all": "全部",
  "site.source": "來源：",
  "site.srcVideo": "影片",
@@ -460,7 +460,6 @@
   "解压，打开 demo.html": "解壓，打开 demo.html",
   "你会看到这套风格的完整页面（落地页 + 105 个组件），双击就能看。": "你會看到這套風格的完整頁面（落地頁 + 105 個元件），雙擊就能看。",
   "想做自己的页面": "想做自己的頁面",
-  "点「📋 复制给 AI 的话」，粘给任意 AI，把最后一行换成你的需求即可。": "點「📋 複製給 AI 的話」，粘給任意 AI，把最後一行換成你的需求即可。",
   "进阶：想自己改代码？": "進階：想自己改程式碼？",
   "复制 CSS 变量": "複製 CSS 變量",
   "zip 里还有 spec.md（规格卡）和 theme.css（现成样式表）": "zip 裡還有 spec.md（規格卡）和 theme.css（現成樣式表）",
@@ -1041,6 +1040,7 @@
   "合计": "合計",
   "← 速查表": "← 速查表",
   "◱ 组件（105）": "◱ 元件（105）",
-  "home.feel.light": "home.feel.light"
+  "home.feel.light": "home.feel.light",
+  "点「📋 复制给 AI 的话」，把包里的 theme.css 和 spec.md 一起交给 AI，它就知道该怎么用这套 tokens。": "點「📋 複製給 AI 的話」，把包裡的 theme.css 和 spec.md 一起交給 AI，它就知道該怎麼用這套 tokens。"
  }
 }
